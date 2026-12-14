@@ -4,6 +4,18 @@
 > 익명 투표 SNS 사용자의 행동 흐름을 **행동 루프 관점**에서 정의하고, 주요 이탈 지점과 결제 전환 구조를 분석해 개선 방향을 제안한 프로젝트입니다.
 
 ---
+## 김민우 | 프로젝트에서 맡은 분석
+
+익명 투표 SNS에서 **친구 관계가 형성된 뒤 사용자가 투표를 받기까지의 과정**을 분석했습니다. 팀의 행동 루프 중 친구 관계 형성(Step 2)과 투표 수신(Step 3) 구간을 맡았습니다.
+
+| 담당 작업 | 수행 내용 | 분석 자료 |
+|---|---|---|
+| 친구·투표 행동 탐색 | SQL로 친구 요청·수락과 투표 참여·수신·열람·답장 기록을 살펴보고, 사용자별로 집계할 수 있는 행동 지표를 확인했습니다. | [탐색 SQL](https://github.com/minwookim-data/sns-user-behavior-analysis/blob/main/sql/exploration/kmin/eda_kmin_topic.sql) |
+| 투표 데이터 전처리 | 질문·개별 투표·질문 세트 테이블의 결측값, 이상치, 중복을 점검하고 ID와 날짜 컬럼의 자료형을 통일했습니다. | [전처리 노트북](https://github.com/minwookim-data/sns-user-behavior-analysis/blob/preprocess/polls-tables/notebooks/preprocessing/prep-polls.ipynb) |
+| 친구 관계와 투표 수신 분석 | 투표 기록 800,793건에서 고유 수신자 13,811명을 확인하고, 가입·친구 관계 형성 조건을 차례로 적용해 단계별 사용자 수를 검증했습니다. | [Step 2~3 분석 노트북](https://github.com/minwookim-data/sns-user-behavior-analysis/blob/main/notebooks/eda/selected_segments/step2_3_friend_to_vote/eda_kmin_1.ipynb) |
+
+---
+
 
 ## 1. 프로젝트 개요
 
